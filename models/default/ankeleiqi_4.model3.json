@@ -1,0 +1,642 @@
+{
+  "Version": 3,
+  "ConfVer": 0,
+  "Type": 0,
+  "Bounds": {
+    "Width": 47.62086,
+    "Height": 28.5117741,
+    "CenterX": -1.98348022,
+    "CenterY": 4.266312
+  },
+  "FileReferences": {
+    "Moc": "ankeleiqi_4.moc3",
+    "Textures": [
+      "textures/texture_00.png",
+      "textures/texture_01.png"
+    ],
+    "Physics": "ankeleiqi_4.physics3.json",
+    "PhysicsV2": {
+      "File": "ankeleiqi_4.physics3.json"
+    },
+    "Motions": {
+      "Idle": [
+        {
+          "File": "motions/idle.motion3.json",
+          "VarFloats": [
+            {
+              "Name": "idle",
+              "Type": 1,
+              "Code": "equal 0"
+            }
+          ]
+        },
+        {
+          "File": "motions/idle1.motion3.json",
+          "Interruptable": true,
+          "VarFloats": [
+            {
+              "Name": "idle",
+              "Type": 1,
+              "Code": "equal 1"
+            }
+          ]
+        },
+        {
+          "File": "motions/idle2.motion3.json",
+          "VarFloats": [
+            {
+              "Name": "idle",
+              "Type": 1,
+              "Code": "equal 2"
+            }
+          ]
+        },
+        {
+          "File": "motions/idle3.motion3.json",
+          "VarFloats": [
+            {
+              "Name": "idle",
+              "Type": 1,
+              "Code": "equal 3"
+            }
+          ]
+        },
+        {
+          "File": "motions/idle4.motion3.json",
+          "VarFloats": [
+            {
+              "Name": "idle",
+              "Type": 1,
+              "Code": "equal 4"
+            }
+          ]
+        },
+        {
+          "File": "motions/idle5.motion3.json",
+          "VarFloats": [
+            {
+              "Name": "idle",
+              "Type": 1,
+              "Code": "equal 5"
+            }
+          ]
+        },
+        {
+          "File": "motions/idle6.motion3.json",
+          "VarFloats": [
+            {
+              "Name": "idle",
+              "Type": 1,
+              "Code": "equal 6"
+            }
+          ]
+        },
+        {
+          "File": "motions/idle7.motion3.json",
+          "VarFloats": [
+            {
+              "Name": "idle",
+              "Type": 1,
+              "Code": "equal 7"
+            }
+          ]
+        },
+        {
+          "File": "motions/idle8.motion3.json",
+          "VarFloats": [
+            {
+              "Name": "idle",
+              "Type": 1,
+              "Code": "equal 8"
+            }
+          ]
+        },
+        {
+          "File": "motions/idle9.motion3.json",
+          "VarFloats": [
+            {
+              "Name": "idle",
+              "Type": 1,
+              "Code": "equal 9"
+            }
+          ]
+        },
+        {
+          "File": "motions/idle10.motion3.json",
+          "VarFloats": [
+            {
+              "Name": "idle",
+              "Type": 1,
+              "Code": "equal 10"
+            }
+          ]
+        },
+        {
+          "File": "motions/idle11.motion3.json",
+          "VarFloats": [
+            {
+              "Name": "idle",
+              "Type": 1,
+              "Code": "equal 11"
+            }
+          ]
+        },
+        {
+          "File": "motions/idle12.motion3.json",
+          "VarFloats": [
+            {
+              "Name": "idle",
+              "Type": 1,
+              "Code": "equal 12"
+            }
+          ]
+        },
+        {
+          "File": "motions/idle13.motion3.json",
+          "VarFloats": [
+            {
+              "Name": "idle",
+              "Type": 1,
+              "Code": "equal 13"
+            }
+          ]
+        },
+        {
+          "File": "motions/idle14.motion3.json",
+          "VarFloats": [
+            {
+              "Name": "idle",
+              "Type": 1,
+              "Code": "equal 14"
+            }
+          ]
+        }
+      ],
+      "complete": [
+        {
+          "File": "motions/complete.motion3.json"
+        }
+      ],
+      "effect": [
+        {
+          "File": "motions/effect.motion3.json"
+        }
+      ],
+      "home": [
+        {
+          "File": "motions/home.motion3.json"
+        }
+      ],
+      "Startlogin": [
+        {
+          "File": "motions/login.motion3.json"
+        }
+      ],
+      "mail": [
+        {
+          "File": "motions/mail.motion3.json"
+        }
+      ],
+      "mission": [
+        {
+          "File": "motions/mission.motion3.json"
+        }
+      ],
+      "mission_complete": [
+        {
+          "File": "motions/mission_complete.motion3.json"
+        }
+      ],
+      "Tapmain_1": [
+        {
+          "File": "motions/main_1.motion3.json",
+          "VarFloats": [
+            {
+              "Name": "idle",
+              "Type": 1,
+              "Code": "equal 1"
+            }
+          ]
+        }
+      ],
+      "main_2": [
+        {
+          "File": "motions/main_2.motion3.json"
+        }
+      ],
+      "main_3": [
+        {
+          "File": "motions/main_3.motion3.json"
+        }
+      ],
+      "main_4": [
+        {
+          "File": "motions/main_4.motion3.json"
+        }
+      ],
+      "TapTouchBody": [
+        {
+          "File": "motions/touch_body.motion3.json"
+        }
+      ],
+      "touch_head": [
+        {
+          "File": "motions/touch_head.motion3.json"
+        }
+      ],
+      "TapTouchIdle1": [
+        {
+          "File": "motions/touch_idle1.motion3.json",
+          "VarFloats": [
+            {
+              "Name": "idle",
+              "Type": 1,
+              "Code": "equal 0"
+            },
+            {
+              "Name": "idle",
+              "Type": 2,
+              "Code": "assign 1"
+            }
+          ]
+        }
+      ],
+      "TapTouchIdle2": [
+        {
+          "File": "motions/touch_idle17.motion3.json",
+          "VarFloats": [
+            {
+              "Name": "idle",
+              "Type": 1,
+              "Code": "equal 1"
+            },
+            {
+              "Name": "idle",
+              "Type": 2,
+              "Code": "assign 2"
+            }
+          ]
+        }
+      ],
+      "TapTouchIdle5": [
+        {
+          "File": "motions/touch_idle5.motion3.json",
+          "VarFloats": [
+            {
+              "Name": "idle",
+              "Type": 1,
+              "Code": "equal 1"
+            },
+            {
+              "Name": "idle",
+              "Type": 2,
+              "Code": "assign 5"
+            }
+          ]
+        }
+      ],
+      "touch_idle6": [
+        {
+          "File": "motions/touch_idle6.motion3.json"
+        }
+      ],
+      "touch_idle7": [
+        {
+          "File": "motions/touch_idle7.motion3.json"
+        }
+      ],
+      "touch_idle9": [
+        {
+          "File": "motions/touch_idle9.motion3.json"
+        }
+      ],
+      "touch_idle10": [
+        {
+          "File": "motions/touch_idle10.motion3.json"
+        }
+      ],
+      "touch_idle12": [
+        {
+          "File": "motions/touch_idle12.motion3.json"
+        }
+      ],
+      "touch_idle13": [
+        {
+          "File": "motions/touch_idle13.motion3.json"
+        }
+      ],
+      "touch_idle14": [
+        {
+          "File": "motions/touch_idle14.motion3.json"
+        }
+      ],
+      "touch_idle17": [
+        {
+          "File": "motions/touch_idle17.motion3.json"
+        }
+      ],
+      "touch_idle16": [
+        {
+          "File": "motions/touch_idle16.motion3.json"
+        }
+      ],
+      "touch_drag5": [
+        {
+          "File": "motions/touch_drag5.motion3.json"
+        }
+      ],
+      "touch_special": [
+        {
+          "File": "motions/touch_special.motion3.json"
+        }
+      ],
+      "wedding": [
+        {
+          "File": "motions/wedding.motion3.json"
+        }
+      ],
+      "菜单组": [
+        {
+          "Name": "菜单",
+          "Text": "菜单",
+          "Choices": [
+            {
+              "Text": "动作组",
+              "NextMtn": "菜单组:动作组"
+            }
+          ],
+          "TextDuration": 60000,
+          "VarFloats": [
+            {
+              "Name": "idle",
+              "Type": 1,
+              "Code": "equal 0"
+            }
+          ]
+        },
+        {
+          "Name": "动作组",
+          "Text": "动作选择",
+          "Choices": [
+            {
+              "Text": "动作1",
+              "NextMtn": "complete"
+            },
+            {
+              "Text": "动作2",
+              "NextMtn": "effect"
+            },
+            {
+              "Text": "动作3",
+              "NextMtn": "home"
+            },
+            {
+              "Text": "动作4",
+              "NextMtn": "Startlogin"
+            },
+            {
+              "Text": "动作5",
+              "NextMtn": "mail"
+            },
+            {
+              "Text": "动作6",
+              "NextMtn": "mission"
+            },
+            {
+              "Text": "动作7",
+              "NextMtn": "mission_complete"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "Controllers": {
+    "ParamHit": {},
+    "ParamLoop": {},
+    "KeyTrigger": {
+      "Enabled": true
+    },
+    "ParamTrigger": {},
+    "AreaTrigger": {},
+    "HandTrigger": {},
+    "EyeBlink": {
+      "MinInterval": 500,
+      "MaxInterval": 6000,
+      "Items": [
+        {
+          "Id": "ParamEyeLOpen",
+          "Min": 0.0,
+          "Max": 1.0,
+          "BlendMode": 2,
+          "Input": 0
+        },
+        {
+          "Id": "ParamEyeROpen",
+          "Min": 0.0,
+          "Max": 1.0,
+          "BlendMode": 2,
+          "Input": 0
+        }
+      ],
+      "Enabled": true
+    },
+    "LipSync": {
+      "Gain": 5.0,
+      "Items": [
+        {
+          "Id": "ParamMouthOpenY",
+          "Min": 0.0,
+          "Max": 1.0,
+          "Input": 0
+        }
+      ],
+      "Enabled": true
+    },
+    "MouseTracking": {
+      "SmoothTime": 0.15,
+      "Enabled": true
+    },
+    "AutoBreath": {
+      "Enabled": true
+    },
+    "ExtraMotion": {
+      "Enabled": true
+    },
+    "Accelerometer": {
+      "Enabled": true
+    },
+    "Microphone": {},
+    "Transform": {},
+    "FaceTracking": {
+      "Enabled": true
+    },
+    "HandTracking": {},
+    "ParamValue": {},
+    "PartOpacity": {},
+    "ArtmeshOpacity": {
+      "Enabled": true
+    },
+    "ArtmeshColor": {},
+    "ArtmeshCulling": {
+      "DefaultMode": 0
+    },
+    "IntimacySystem": {}
+  },
+  "HitAreas": [
+    {
+      "Name": "TouchBody",
+      "Id": "TouchBody"
+    },
+    {
+      "Name": "TouchHead",
+      "Id": "TouchHead"
+    },
+    {
+      "Name": "TouchSpecial",
+      "Id": "TouchSpecial"
+    },
+    {
+      "Name": "TouchDrag1",
+      "Id": "TouchDrag1"
+    },
+    {
+      "Name": "TouchDrag2",
+      "Id": "TouchDrag2"
+    },
+    {
+      "Name": "TouchDrag3",
+      "Id": "TouchDrag3"
+    },
+    {
+      "Name": "TouchDrag4",
+      "Id": "TouchDrag4"
+    },
+    {
+      "Name": "TouchDrag5",
+      "Id": "TouchDrag5"
+    },
+    {
+      "Name": "TouchDrag6",
+      "Id": "TouchDrag6"
+    },
+    {
+      "Name": "TouchDrag7",
+      "Id": "TouchDrag7"
+    },
+    {
+      "Name": "TouchDrag8",
+      "Id": "TouchDrag8"
+    },
+    {
+      "Name": "TouchDrag9",
+      "Id": "TouchDrag9"
+    },
+    {
+      "Name": "TouchDrag10",
+      "Id": "TouchDrag10"
+    },
+    {
+      "Name": "TouchIdle1",
+      "Id": "TouchIdle1",
+      "IgnoreVisibility": true
+    },
+    {
+      "Name": "TouchIdle2",
+      "Id": "TouchIdle2",
+      "Order": 1,
+      "IgnoreVisibility": true
+    },
+    {
+      "Name": "TouchIdle3",
+      "Id": "TouchIdle3",
+      "IgnoreVisibility": true
+    },
+    {
+      "Name": "TouchIdle4",
+      "Id": "TouchIdle4",
+      "IgnoreVisibility": true
+    },
+    {
+      "Name": "TouchIdle5",
+      "Id": "TouchIdle5",
+      "IgnoreVisibility": true
+    },
+    {
+      "Name": "TouchIdle6",
+      "Id": "TouchIdle6"
+    },
+    {
+      "Name": "TouchIdle7",
+      "Id": "TouchIdle7"
+    },
+    {
+      "Name": "TouchIdle8",
+      "Id": "TouchIdle8"
+    },
+    {
+      "Name": "TouchIdle9",
+      "Id": "TouchIdle9"
+    },
+    {
+      "Name": "TouchIdle10",
+      "Id": "TouchIdle10"
+    },
+    {
+      "Name": "TouchIdle17",
+      "Id": "TouchIdle17"
+    },
+    {
+      "Name": "TouchIdle16",
+      "Id": "TouchIdle16"
+    },
+    {
+      "Name": "TouchIdle15",
+      "Id": "TouchIdle15"
+    },
+    {
+      "Name": "TouchIdle14",
+      "Id": "TouchIdle14"
+    },
+    {
+      "Name": "TouchIdle13",
+      "Id": "TouchIdle13"
+    },
+    {
+      "Name": "TouchIdle12",
+      "Id": "TouchIdle12"
+    },
+    {
+      "Name": "TouchIdle11",
+      "Id": "TouchIdle11"
+    },
+    {
+      "Name": "TouchIdle18",
+      "Id": "TouchIdle18"
+    },
+    {
+      "Name": "TouchIdle19",
+      "Id": "TouchIdle19"
+    },
+    {
+      "Name": "TouchIdle20",
+      "Id": "TouchIdle20"
+    },
+    {
+      "Name": "TouchIdle21",
+      "Id": "TouchIdle21"
+    },
+    {
+      "Name": "菜单",
+      "Id": "ArtMesh419",
+      "Motion": "菜单组:菜单"
+    }
+  ],
+  "Options": {
+    "Name": "ankeleiqi_4",
+    "ScaleFactor": 0.15,
+    "PositionX": 1.494594,
+    "PositionY": -4.539573,
+    "TexType": 0
+  }
+}

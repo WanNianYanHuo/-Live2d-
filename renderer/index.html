@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- PixiJS 需要 unsafe-eval，打包后可根据需要收紧 -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-eval'; style-src 'self' 'unsafe-inline'; connect-src 'self' pet:; img-src 'self' data: pet:;">
+  <title>桌面宠物</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="canvas-container"></div>
+  <div id="no-model-placeholder" class="no-model-placeholder">
+    <p>暂无模型</p>
+    <p class="hint">右键 → 打开设置 → 添加角色与 Live2D 模型</p>
+    <p class="hint">将 .model3.json 所在文件夹放入项目 <code>models</code> 目录</p>
+  </div>
+
+  <!-- 对话：平时只显示底部一条输入栏，历史记录另点「历史」查看 -->
+  <div id="chat-bar" class="chat-bar hidden">
+    <input type="text" id="chat-input" placeholder="输入消息..." />
+    <button type="button" id="chat-send">发送</button>
+    <button type="button" id="chat-toggle-history" title="查看历史">历史</button>
+    <button type="button" id="chat-hide" class="chat-hide-btn" title="隐藏对话栏">隐藏</button>
+  </div>
+  <div id="chat-history-panel" class="panel chat-history-panel hidden">
+    <div class="panel-title">对话历史 <button type="button" id="chat-history-close" class="inline-close">收起</button></div>
+    <div id="chat-messages"></div>
+  </div>
+
+  <div id="status-panel" class="panel hidden">
+    <div class="panel-title">状态</div>
+    <div id="status-content">当前角色：<span id="status-role-name">-</span></div>
+  </div>
+
+  <!-- 气泡 V3：DOM 层，智能边界避让 + 自动尾巴方向 -->
+  <div id="bubble-root">
+    <div id="bubble-container" data-side="left">
+      <div class="bubble-tail"></div>
+      <div id="bubble-content" class="bubble-markdown" tabindex="-1" contenteditable="false"></div>
+  <!-- 界面下方署名与 Bug 反馈 -->
+  <div id="app-footer" class="app-footer">
+    <span class="app-footer-credit">B站万年烟火制作</span>
+    <button type="button" id="app-footer-bug" class="app-footer-btn" title="反馈问题">Bug反馈</button>
+  </div>
+
+    </div>
+  </div>
+
+  <!-- PixiJS + Live2D Cubism 4 仅用（见 vendor/README.md） -->
+  <script src="../node_modules/pixi.js/dist/pixi.min.js"></script>
+  <script src="vendor/live2dcubismcore.min.js"></script>
+  <script src="../node_modules/pixi-live2d-display/dist/cubism4.min.js"></script>
+
+  <script src="../core/role_manager.js"></script>
+  <script src="../core/llm_manager.js"></script>
+  <script src="../core/provider_ollama.js"></script>
+  <script src="../core/provider_api.js"></script>
+  <script src="../core/tts_manager.js"></script>
+  <script src="../config/config_manager.js"></script>
+  <script src="../model/part_manager.js"></script>
+  <script src="../model/motion_manager.js"></script>
+  <script src="state_machine.js"></script>
+  <script src="live2d_manager.js"></script>
+  <script src="ui_manager.js"></script>
+  <script src="ui/bubble/TextStreamer.js"></script>
+  <script src="ui/bubble_ui.js"></script>
+  <script src="ui/bubble_manager.js"></script>
+  <script src="renderer.js"></script>
+</body>
+</html>

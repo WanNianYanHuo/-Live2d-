@@ -1,0 +1,21 @@
+{
+  "name": "desktop-pet",
+  "version": "0.2.0",
+  "description": "基于 Electron 的低占用桌面宠物程序",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron . --enable-logging",
+    "debug": "electron . --enable-logging --pet-debug"
+  },
+  "keywords": ["electron", "live2d", "desktop-pet"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^28.0.0"
+  },
+  "dependencies": {
+    "pixi.js": "^7.3.2",
+    "pixi-live2d-display": "^0.4.0"
+  }
+}
